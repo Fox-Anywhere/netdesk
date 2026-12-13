@@ -1,0 +1,21 @@
+netdesk - licenza d'uso
+Copyright (c) 2026 Davide D'Amico. Tutti i diritti riservati.
+
+1. Uso. Puoi usare netdesk gratuitamente, anche per lavoro e in azienda, su quanti PC vuoi.
+2. Copie. Puoi distribuire copie dei file originali, gratis e senza modifiche, insieme a questo file e a
+   THIRD-PARTY-NOTICES.txt. Non puoi venderle, modificarle o presentarle come opera tua.
+3. Sorgente. Il codice sorgente non è compreso in questa licenza. Restano salvi i diritti che la legge ti riconosce
+   e che un contratto non può escludere.
+4. Componenti di terzi. netdesk contiene componenti di altri autori, ciascuno con la propria licenza, riportata in
+   THIRD-PARTY-NOTICES.txt. Queste condizioni non limitano i diritti che quelle licenze ti danno. In particolare le
+   librerie Qt e PySide6 nella cartella _internal sono sotto LGPL-3.0: puoi sostituirle con una versione modificata
+   e, per correggere le tue modifiche, analizzare il programma e fare reverse engineering, come spiegato in
+   THIRD-PARTY-NOTICES.txt. I componenti distribuibili di Microsoft si possono usare solo alle condizioni indicate in
+   quel file: non alterarne le note di copyright e di marchio, non usare i marchi Microsoft per suggerire
+   un'approvazione, non distribuirli per piattaforme diverse da quelle Microsoft, non includerli in programmi
+   dannosi, ingannevoli o illeciti.
+5. Nessuna garanzia. netdesk è fornito così com'è. Modifica il file hosts di Windows solo quando lo chiedi tu e dopo
+   averne fatto una copia, ma le sue misure e i suoi report non sostituiscono la tua verifica. Nei limiti consentiti
+   dalla legge, l'autore non risponde dei danni derivanti dall'uso.
+
+Contatto: contatti@damicodavide.com
