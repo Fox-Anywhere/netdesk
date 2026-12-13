@@ -4,6 +4,10 @@ Strumenti di rete per Windows in un solo programma: monitor continuo di più hos
 traceroute, gestione del file hosts con copia di sicurezza, e controlli veloci su DNS, certificati TLS, MTU, subnet e
 interfacce. Lavora sul tuo PC e contatta solo gli host che indichi tu.
 
+> **English:** a Windows network toolbox in one program — multi-host ping/TCP monitor with DOWN/UP alerts and HTML/CSV
+> reports, traceroute, hosts-file manager with backups, and quick DNS, TLS certificate, MTU, subnet and interface checks.
+> Runs locally and only contacts the hosts you choose. The interface and docs are in Italian.
+
 **Download:** pagina [Releases](https://github.com/Fox-Anywhere/netdesk/releases). Windows a 64 bit, nessuna
 installazione: estrai lo zip e avvia `netdesk.exe`.
 
