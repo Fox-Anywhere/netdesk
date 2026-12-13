@@ -8,7 +8,7 @@ interfacce. Lavora sul tuo PC e contatta solo gli host che indichi tu.
 installazione: estrai lo zip e avvia `netdesk.exe`.
 
 Questo repository distribuisce il programma: il codice sorgente non è pubblicato. I file non hanno una firma digitale,
-quindi Windows può mostrare un avviso: confronta prima lo SHA-256 con quello di `SHA256SUMS.txt`.
+quindi Windows può mostrare un avviso al primo avvio: vedi [Primo avvio](#primo-avvio).
 
 ## Perché esiste
 
@@ -28,6 +28,28 @@ non risponde e per quanto è rimasto giù, preparare un report per il cliente o 
   prima una copia di sicurezza, che si può ripristinare.
 - **Altri strumenti:** confronto delle risposte DNS di più resolver, certificato TLS di un servizio e sua scadenza, MTU
   massima verso un host, calcolo e sovrapposizione di subnet, interfacce del PC e IP pubblico (solo su richiesta).
+
+## Primo avvio
+
+1. Dalla pagina [Releases](https://github.com/Fox-Anywhere/netdesk/releases) scarica
+   `netdesk-<versione>-windows-x64.zip`. Non serve «Source code»: lo aggiunge GitHub e contiene solo questa pagina e
+   le licenze.
+2. Controlla che l'impronta SHA-256 dello zip sia uguale a quella scritta in `SHA256SUMS.txt`:
+
+   ```powershell
+   Get-FileHash .\netdesk-0.1.0-windows-x64.zip -Algorithm SHA256
+   ```
+
+3. Se coincide, sblocca lo zip prima di estrarlo: tasto destro → **Proprietà** → spunta **Sblocca** → **OK** (oppure
+   `Unblock-File .\netdesk-0.1.0-windows-x64.zip` in PowerShell). Così Windows non tratta i file estratti come
+   scaricati da internet.
+4. Estrai tutta la cartella, non solo `netdesk.exe`: senza la cartella `_internal` il programma non parte.
+
+Se non hai sbloccato lo zip, al primo avvio può comparire **PC protetto da Windows** (Microsoft Defender SmartScreen)
+con «Editore sconosciuto». Succede ai programmi senza firma digitale che non sono ancora stati scaricati da molte
+persone. Se l'impronta coincide, clicca **Esegui comunque**; se vedi solo «Non eseguire», clicca prima **Ulteriori
+informazioni**. Su un PC gestito dall'azienda, o con Smart App Control attivo, Windows può bloccare il programma
+senza offrire «Esegui comunque»: in quel caso chiedi a chi gestisce il PC.
 
 ## Uso
 
